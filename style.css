@@ -1,0 +1,48 @@
+body{
+    background-color: rgba(6, 152, 103, 0.674);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.Calculator{
+    background-color: #dbdbdb;
+    padding: 15px;
+    border-color: rgb(1, 65, 44);
+    border-radius: 4px;
+    width: 250px;
+    align-items: center;
+}
+
+#display{
+    width: 100%;
+    height: 50px;
+    font-size: 24px;
+    text-align: right;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    margin-right: 10px;
+
+}
+
+.Buttons{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:10px;
+
+}
+button{
+    padding: 10px;
+    font-size: 20px;
+    border-color: rgb(173, 174, 174);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+
+}
+button:hover{
+    background-color: rgb(181, 184, 182);
+
+}
